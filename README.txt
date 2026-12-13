@@ -1,4 +1,4 @@
-ABDI GEBISA — WEB DEVELOPER PORTFOLIO
+GEBISA — WEB DEVELOPER PORTFOLIO
 
 FILES
 - index.html: page content
@@ -18,6 +18,4 @@ BEFORE PUBLISHING
 - Review every project description so it accurately reflects your own contribution.
 
 NOTES
-- The contact links open Telegram and LinkedIn. There is no fake contact form.
-- The page uses Google Fonts when internet access is available and falls back to system fonts.
-- No paid hosting or backend is required.
+- The contact links open Telegram and LinkedIn
